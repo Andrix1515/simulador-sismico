@@ -1,0 +1,268 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║              🚀 SUBIR TU SIMULADOR A INTERNET - GUÍA RÁPIDA 🚀           ║
+║                                                                           ║
+║                           (3 FORMAS FÁCILES)                             ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ ⭐ OPCIÓN MÁS FÁCIL: USAR GITHUB PAGES (100% GRATIS)                    ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Sin instalaciones extras. Tu simulador estará disponible en 5 minutos.
+
+PASO 1: Crear cuenta GitHub
+  1. Ve a https://github.com/
+  2. Click "Sign up"
+  3. Completa datos (email, contraseña, usuario)
+  4. Verifica tu email
+  5. ✓ Cuenta creada
+
+
+PASO 2: Crear repositorio
+  1. En GitHub, click "+" → "New repository"
+  2. Nombre: simulador-sismico
+  3. Descripción: Simulador de Respuesta Sísmica SDOF
+  4. Público
+  5. ☑ Add a README file (marcar)
+  6. Click "Create repository"
+  7. ✓ Repositorio creado
+
+
+PASO 3: Subir archivos (opción A - Interfaz web, SIN instalación)
+  
+  3.1. En tu repositorio, click "Add file" → "Upload files"
+  3.2. Selecciona estos archivos:
+       ✓ sismo.html
+       ✓ index.html
+       ✓ INICIO.txt
+       ✓ INICIO_RAPIDO.md
+       ✓ README.md
+  3.3. Commit message: "Agregados archivos principales"
+  3.4. Click "Commit changes"
+
+
+PASO 3: Subir archivos (opción B - Con Git, MÁS RÁPIDO)
+  
+  3.1. Instala Git: https://git-scm.com/download/win
+  3.2. Abre PowerShell en tu carpeta del proyecto
+  3.3. Ejecuta estos comandos:
+
+  git config --global user.name "Tu Nombre"
+  git config --global user.email "tu@email.com"
+  git init
+  git add .
+  git commit -m "v1.0 - Simulador Sísmico"
+  git branch -M main
+  git remote add origin https://github.com/TUUSUARIO/simulador-sismico.git
+  git push -u origin main
+
+  3.4. Ingresa tu usuario y contraseña (o token)
+
+
+PASO 4: Activar GitHub Pages
+  1. En tu repositorio, ve a Settings
+  2. En el lado izquierdo, ve a "Pages"
+  3. Source: Deploy from a branch
+  4. Branch: main / (root)
+  5. Click Save
+  6. ✓ Espera 1 minuto
+
+
+PASO 5: ¡Tu sitio está en línea!
+  URL: https://TUUSUARIO.github.io/simulador-sismico/
+  
+  Para acceder directamente al visualizador:
+  https://TUUSUARIO.github.io/simulador-sismico/sismo.html
+
+
+ACTUALIZAR EN EL FUTURO:
+  # Hacer cambios locales, luego:
+  git add .
+  git commit -m "Descripción del cambio"
+  git push
+  # GitHub Pages se actualiza automáticamente
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ ⚡ OPCIÓN RÁPIDA: VERCEL (Más atractiva, también GRATIS)               ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Sitio más rápido y profesional.
+
+PASO 1: Tener código en GitHub
+  (Completar los PASOS 1-3 de la opción anterior primero)
+
+
+PASO 2: Crear cuenta Vercel
+  1. Ve a https://vercel.com/
+  2. Click "Sign Up"
+  3. Click "Continue with GitHub"
+  4. Autoriza Vercel
+  5. ✓ Cuenta creada
+
+
+PASO 3: Crear proyecto
+  1. En Vercel, click "New Project" / "Add New..."
+  2. "Import Git Repository"
+  3. Busca y selecciona "simulador-sismico"
+  4. Click "Import"
+
+
+PASO 4: Configurar (opcional, puedes dejar defaults)
+  Project Name: simulador-sismico
+  Framework Preset: Other
+  Root Directory: ./
+  Build Command: (vacío)
+  Output Directory: (vacío)
+  Click "Deploy"
+
+
+PASO 5: ¡Listo!
+  Tu sitio estará en: https://simulador-sismico.vercel.app
+  
+  Actualizaciones automáticas cada vez que hagas push a GitHub
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🔬 OPCIÓN ANÁLISIS: STREAMLIT CLOUD (Para app.py)                      ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Para desplegar el análisis científico.
+
+PASO 1: Tener código en GitHub
+  (Con app.py, requirements.txt y este archivo en el repositorio)
+
+
+PASO 2: Crear cuenta Streamlit Cloud
+  1. Ve a https://streamlit.io/cloud
+  2. Click "Sign in" → "GitHub"
+  3. Autoriza con GitHub
+  4. ✓ Cuenta creada
+
+
+PASO 3: Deploy
+  1. Click "Create app"
+  2. Repository: simulador-sismico
+  3. Branch: main
+  4. Main file path: app.py
+  5. Click "Deploy"
+
+
+PASO 4: ¡Listo!
+  Tu app estará en: https://simulador-sismico.streamlit.app
+  
+  Gráficas interactivas, análisis numérico, todo en línea
+  Actualizaciones automáticas desde GitHub
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🎯 RECOMENDACIÓN FINAL: COMBO ÓPTIMO                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Lo mejor es desplegar AMBAS:
+
+1️⃣ VISUALIZADOR EN GITHUB PAGES o VERCEL
+   URL: https://simulador-sismico.vercel.app
+   Lo que ves: Animación interactiva de edificios
+   Velocidad: ⚡⚡⚡ muy rápido
+   Costo: Gratis
+
+2️⃣ ANÁLISIS EN STREAMLIT CLOUD
+   URL: https://simulador-sismico.streamlit.app
+   Lo que ves: Gráficas, análisis numérico, estadísticas
+   Velocidad: ⚡⚡ rápido
+   Costo: Gratis
+
+Así tus usuarios pueden elegir:
+✓ Visualizar rápido
+✓ O hacer análisis profundo
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🆘 PROBLEMAS COMUNES                                                   ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+❌ "Git no está instalado"
+  ✓ Solución: Descarga de https://git-scm.com/download/win
+
+❌ "Error: authentication failed"
+  ✓ Solución: Usa Token Personal, no contraseña
+    GitHub → Settings → Developer settings → Tokens → Generate new token
+    Scope: repo
+    Copia y usa como contraseña en Git
+
+❌ "Las imágenes/HTML no carga"
+  ✓ Solución: Verifica que están en la misma carpeta
+             O usa rutas relativas correctas
+
+❌ "Mi sitio dice "Not Found"
+  ✓ Solución: GitHub Pages puede tardar 1-5 minutos
+             Espera un poco e intenta de nuevo
+
+❌ "Vercel dice "No deployable content"
+  ✓ Solución: Verifica que tienes index.html o sismo.html
+             En la raíz del repositorio
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ 🤖 FORMA AUTOMATIZADA (Script PowerShell)                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+Si prefieres automatizar:
+
+1. Instala Git: https://git-scm.com/download/win
+
+2. En la carpeta del proyecto, ejecuta:
+   subir-a-github.bat
+
+3. Responde las preguntas:
+   - Tu usuario GitHub
+   - Tu email
+   - Nombre del repositorio
+
+4. ¡Listo! Sube automáticamente todo a GitHub
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║                    ✓ EN 5 MINUTOS ESTARÁS EN LÍNEA                      ║
+║                                                                           ║
+║    Elige una opción arriba y sigue los pasos. ¡Es muy fácil!             ║
+║                                                                           ║
+║              🎉 Tu simulador será accesible desde cualquier PC             ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+ARCHIVOS DE AYUDA EN TU CARPETA:
+  📖 DESPLIEGUE_INTERNET.md ............ Guía completa con más detalles
+  🔧 upload-to-github.ps1 ............ Script automático (PowerShell)
+  🔧 subir-a-github.bat .............. Lanzador del script
+  📄 vercel.json ..................... Configuración Vercel
+  📄 .gitignore ...................... Archivos a ignorar en Git
+
+PRÓXIMOS PASOS:
+  1. Crea cuenta en GitHub (gratis)
+  2. Sigue una de las 3 opciones arriba
+  3. ¡Comparte tu URL! 🚀

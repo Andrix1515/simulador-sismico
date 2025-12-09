@@ -1,0 +1,302 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                    MAPA DE ARCHIVOS DEL PROYECTO                          ║
+║                   Simulador Sísmico SDOF - v1.0                          ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+ESTRUCTURA COMPLETA:
+
+C:\Users\Asus\Desktop\Nueva carpeta (2)\PYTHON\
+│
+├─ 🎬 ARCHIVOS PRINCIPALES (USA ESTOS PRIMERO)
+│  ├─ index.html ............................ Centro de Control ⭐ INICIO AQUÍ
+│  ├─ sismo.html ............................ Visualizador Web (sin instalación)
+│  └─ app.py ................................ Streamlit (análisis completo)
+│
+├─ 🚀 SCRIPTS DE EJECUCIÓN
+│  ├─ MENU.bat ............................. Menú Interactivo
+│  └─ ejecutar_streamlit.bat ............... Instalación Automática
+│
+├─ 📖 DOCUMENTACIÓN (LEE EN ESTE ORDEN)
+│  ├─ INICIO.txt ........................... ¡LEE PRIMERO! (Este archivo)
+│  ├─ INICIO_RAPIDO.md ..................... Guía de 5 minutos
+│  ├─ README.md ............................ Documentación técnica (500+ líneas)
+│  ├─ CASOS_ESTUDIO.md ..................... 5 casos prácticos + ejercicios
+│  └─ MEJORAS_REALIZADAS.md ................ Resumen de cambios
+│
+├─ 📚 INFORMACIÓN GENERAL
+│  ├─ GUIA_VISUAL.txt ...................... Información clara con ASCII art
+│  ├─ RESUMEN.txt .......................... Resumen ejecutivo completo
+│  └─ CHECKLIST.md ......................... Verificación de requisitos
+│
+├─ ⚙️ CONFIGURACIÓN
+│  ├─ requirements.txt ..................... Dependencias Python
+│  └─ .streamlit/
+│     └─ config.toml ....................... Configuración Streamlit
+│
+└─ 📦 DIRECTORIOS AUTOGENERADOS
+   ├─ .venv/ ............................... Entorno virtual (se crea)
+   └─ __pycache__/ ......................... Cache Python (se genera)
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+GUÍA DE LECTURA RECOMENDADA:
+
+┌─ PARA USUARIO IMPACIENTE (5 minutos) ─────────────────────────────────┐
+│                                                                         │
+│  1. Lee: INICIO.txt (este archivo)
+│  2. Abre: sismo.html
+│  3. ¡Disfruta!
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─ PARA USUARIO NORMAL (20 minutos) ────────────────────────────────────┐
+│                                                                         │
+│  1. Lee: INICIO.txt
+│  2. Lee: INICIO_RAPIDO.md
+│  3. Abre: index.html o sismo.html
+│  4. ¡Explora y experimenta!
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─ PARA USUARIO TÉCNICO (1-2 horas) ────────────────────────────────────┐
+│                                                                         │
+│  1. Lee: README.md (documentación técnica)
+│  2. Lee: CASOS_ESTUDIO.md (ejemplos)
+│  3. Ejecuta: ejecutar_streamlit.bat
+│  4. Experimenta con Streamlit
+│  5. Revisa: MEJORAS_REALIZADAS.md
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+CÓMO ELEGIR QUÉ ABRIR:
+
+┌─ QUIERO VER LA ANIMACIÓN (¡AHORA!) ──────────────────────────────────┐
+│                                                                         │
+│  → ABRE: sismo.html
+│  → TIPO: HTML puro, sin instalación
+│  → TIEMPO: 5 segundos para empezar
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─ QUIERO ELEGIR ENTRE OPCIONES ────────────────────────────────────┐
+│                                                                         │
+│  → ABRE: index.html
+│  → TIPO: Centro de control interactivo
+│  → INCLUYE: Enlaces a todas las opciones
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─ QUIERO MENÚ INTERACTIVO ─────────────────────────────────────────┐
+│                                                                         │
+│  → EJECUTA: MENU.bat
+│  → TIPO: Menú de terminal interactivo
+│  → INCLUYE: Todas las opciones en un menú
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─ QUIERO ANÁLISIS NUMÉRICO PROFUNDO ───────────────────────────────┐
+│                                                                         │
+│  → EJECUTA: ejecutar_streamlit.bat (primera vez)
+│  → O: streamlit run app.py (usos posteriores)
+│  → TIPO: Aplicación científica con gráficas
+│  → TIEMPO: 1-2 minutos de instalación (primera vez)
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+DESCRIPCIÓN DETALLADA DE ARCHIVOS:
+
+📌 ÍNDICE.HTML (12 KB)
+   ├─ Propósito: Centro de control principal
+   ├─ Uso: Abre para elegir entre opciones
+   ├─ Requisitos: Navegador moderno
+   ├─ Tiempo de carga: <1 segundo
+   └─ Contenido: Botones enlaces a sismo.html y Streamlit
+
+📌 SISMO.HTML (42 KB)
+   ├─ Propósito: Visualizador web con animación
+   ├─ Uso: Interacción real con la simulación
+   ├─ Requisitos: Solo navegador, sin instalación
+   ├─ Características: 3 edificios, luces, onda
+   └─ Controles: Deslizadores, play/pausa, línea de tiempo
+
+📌 APP.PY (5 KB)
+   ├─ Propósito: Análisis científico con Streamlit
+   ├─ Uso: Ejecutar con Streamlit para análisis profundo
+   ├─ Requisitos: Python 3.8+
+   ├─ Características: 6+ gráficas, análisis de energía
+   └─ Instalación: Automática con ejecutar_streamlit.bat
+
+📌 INICIO_RAPIDO.MD
+   ├─ Propósito: Guía de inicio rápido
+   ├─ Contenido: Paso a paso para empezar
+   ├─ Tiempo de lectura: 5-10 minutos
+   ├─ Incluye: Solución de problemas, ejemplos
+   └─ Lee PRIMERO si necesitas ayuda
+
+📌 README.MD
+   ├─ Propósito: Documentación técnica completa
+   ├─ Contenido: 500+ líneas de documentación
+   ├─ Incluye: Ecuaciones, referencias, guías
+   ├─ Tiempo de lectura: 30-60 minutos
+   └─ Para: Usuarios técnicos y estudiantes
+
+📌 CASOS_ESTUDIO.MD
+   ├─ Propósito: Ejemplos prácticos
+   ├─ Contenido: 5 casos reales + ejercicios
+   ├─ Incluye: Análisis, predicciones, experimentos
+   ├─ Tiempo de lectura: 30-45 minutos
+   └─ Para: Aprender por práctica
+
+📌 GUIA_VISUAL.TXT
+   ├─ Propósito: Información visual y clara
+   ├─ Contenido: ASCII art y estructura visual
+   ├─ Incluye: Instrucciones, características
+   ├─ Tiempo de lectura: 15-20 minutos
+   └─ Para: Lectura visual rápida
+
+📌 MEJORAS_REALIZADAS.MD
+   ├─ Propósito: Resumen de cambios realizados
+   ├─ Contenido: Comparativa antes/después
+   ├─ Incluye: Características técnicas, mejoras
+   ├─ Tiempo de lectura: 10-15 minutos
+   └─ Para: Ver qué cambió
+
+📌 CHECKLIST.MD
+   ├─ Propósito: Verificación de requisitos
+   ├─ Contenido: Lista de verificación completa
+   ├─ Incluye: Todos los requisitos cumplidos
+   ├─ Tiempo de lectura: 5-10 minutos
+   └─ Para: Verificar completitud
+
+📌 RESUMEN.TXT
+   ├─ Propósito: Resumen ejecutivo
+   ├─ Contenido: Información de nivel ejecutivo
+   ├─ Incluye: Requerimientos, características, validación
+   ├─ Tiempo de lectura: 15-20 minutos
+   └─ Para: Vista general completa
+
+📌 MENU.BAT
+   ├─ Propósito: Menú interactivo de ejecución
+   ├─ Uso: Doble clic para abrir menú
+   ├─ Requisitos: Windows
+   ├─ Funciones: Elegir opciones y abrir archivos
+   └─ Para: Usuarios que prefieren menú gráfico
+
+📌 EJECUTAR_STREAMLIT.BAT
+   ├─ Propósito: Instalación automática
+   ├─ Uso: Doble clic para instalar y ejecutar
+   ├─ Requisitos: Python instalado
+   ├─ Incluye: Instalación de librerías + ejecución
+   └─ Para: Simplificar instalación de Streamlit
+
+📌 REQUIREMENTS.TXT
+   ├─ Propósito: Lista de dependencias Python
+   ├─ Contenido: Librerías necesarias
+   ├─ Uso: pip install -r requirements.txt
+   └─ Versiones: Compatible con Python 3.8+
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+RESUMEN RÁPIDO DE CONTENIDOS:
+
+APLICACIÓN PRINCIPAL:
+  • sismo.html - Visualizador web
+  • app.py - Análisis Streamlit
+
+INTERFACES:
+  • index.html - Centro de control
+  • MENU.bat - Menú terminal
+
+DOCUMENTACIÓN (5 GUÍAS):
+  • INICIO_RAPIDO.md - Empieza aquí
+  • README.md - Referencia técnica
+  • CASOS_ESTUDIO.md - Ejemplos prácticos
+  • GUIA_VISUAL.txt - Info visual
+  • MEJORAS_REALIZADAS.md - Cambios
+
+INFORMACIÓN:
+  • CHECKLIST.md - Verificación
+  • RESUMEN.txt - Ejecutivo
+  • INICIO.txt - Este archivo
+
+CONFIGURACIÓN:
+  • requirements.txt - Dependencias
+  • .streamlit/config.toml - Config
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+RUTAS DE ACCESO RÁPIDO:
+
+┌─ VER ANIMACIÓN INMEDIATAMENTE ────────────────────────────────────┐
+│  1. Navega a: C:\Users\Asus\Desktop\Nueva carpeta (2)\PYTHON     │
+│  2. Abre: sismo.html (doble clic)                                │
+│  ✓ Listo en 5 segundos sin instalación                           │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─ INSTALAR Y EJECUTAR STREAMLIT ───────────────────────────────────┐
+│  1. Navega a: C:\Users\Asus\Desktop\Nueva carpeta (2)\PYTHON     │
+│  2. Ejecuta: ejecutar_streamlit.bat (doble clic)                 │
+│  ✓ Instalación automática + ejecución                            │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─ LEER DOCUMENTACIÓN RÁPIDA ───────────────────────────────────────┐
+│  1. Navega a: C:\Users\Asus\Desktop\Nueva carpeta (2)\PYTHON     │
+│  2. Abre: INICIO_RAPIDO.md (doble clic)                          │
+│  ✓ Guía completa en 5-10 minutos                                 │
+└─────────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+CHECKLIST ANTES DE EMPEZAR:
+
+☑ ¿Tengo navegador moderno?
+  → Sí: Usa sismo.html
+  → No: Descarga Chrome/Firefox gratis
+
+☑ ¿Tengo Python instalado?
+  → Sí: Usa Streamlit directamente
+  → No: Descarga desde python.org (gratis)
+
+☑ ¿Tengo internet?
+  → Sí: Pueden instalarse librerías
+  → No: Usa sismo.html (funciona offline)
+
+☑ ¿Tengo tiempo?
+  → 5 minutos: Usa sismo.html
+  → 30 minutos: Lee guía + experimenta
+  → 2+ horas: Lee todo + Streamlit
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+SOPORTE Y AYUDA:
+
+Si tienes dudas, consulta en este orden:
+  1. INICIO_RAPIDO.md - Solución de problemas incluida
+  2. GUIA_VISUAL.txt - Información visual clara
+  3. README.md - Documentación técnica completa
+  4. CASOS_ESTUDIO.md - Ejemplos prácticos
+
+Todos los archivos están en tu carpeta del proyecto.
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+                        ¡BIENVENIDO AL SIMULADOR!
+
+        Elige tu punto de entrada arriba y ¡comienza a explorar!
+
+                      ✅ TODO ESTÁ LISTO PARA USAR
+
+═══════════════════════════════════════════════════════════════════════════

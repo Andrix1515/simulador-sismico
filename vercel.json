@@ -1,0 +1,15 @@
+#!/usr/bin/env node
+
+/**
+ * Configuración para Vercel
+ * Deploy automático del visualizador web
+ */
+
+module.exports = {
+  rewrites: async () => [
+    {
+      source: '/:path*',
+      destination: '/:path*',
+    },
+  ],
+};

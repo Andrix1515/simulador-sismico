@@ -1,0 +1,341 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║            🚀 SUBIR EN INTERNET EN 5 MINUTOS - GUÍA PASO A PASO 🚀       ║
+║                                                                           ║
+║                    (SIN INSTALAR NADA COMPLICADO)                        ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════
+ OPCIÓN MÁS FÁCIL: GITHUB PAGES + VERCEL (¡TODO GRATIS!)
+═══════════════════════════════════════════════════════════════════════════
+
+Sin necesidad de pagar nada. Sin necesidad de tu PC después.
+En 5 minutos tu simulador estará en línea.
+
+
+PASO 1: CREAR CUENTA GITHUB (2 MINUTOS)
+────────────────────────────────────────────────────────────────────────────
+
+1. Abre: https://github.com/
+
+2. Click el botón "Sign up" (arriba a la derecha)
+
+3. Completa:
+   - Email: Tu correo
+   - Password: Una contraseña segura (anótala)
+   - Username: simulador-sismico (o lo que prefieras)
+
+4. Click "Create account"
+
+5. Verifica tu email:
+   - GitHub te enviará un correo
+   - Haz click en el enlace de verificación
+   - ✓ Cuenta creada
+
+
+PASO 2: CREAR REPOSITORIO GITHUB (1 MINUTO)
+────────────────────────────────────────────────────────────────────────────
+
+1. Ya en GitHub, ve a tu perfil (click en tu avatar arriba a la derecha)
+
+2. Click en "Repositories"
+
+3. Click el botón verde "New"
+
+4. Completa:
+   - Repository name: simulador-sismico
+   - Description: Simulador de Respuesta Sísmica SDOF
+   - Public: ☑ MARCAR
+   - ☑ Add a README file (MARCAR)
+
+5. Click "Create repository"
+
+   ✓ Tu repositorio está creado
+
+
+PASO 3: SUBIR TUS ARCHIVOS (2 MINUTOS)
+────────────────────────────────────────────────────────────────────────────
+
+OPCIÓN A: SIN INSTALAR NADA (MÁS FÁCIL)
+
+1. En tu repositorio GitHub, haz click en "Add file" (botón verde)
+
+2. Click en "Upload files"
+
+3. En tu computadora, navega a:
+   C:\Users\Asus\Desktop\Nueva carpeta (2)\PYTHON\
+
+4. Selecciona estos archivos:
+   ✓ sismo.html
+   ✓ index.html
+   ✓ INICIO_RAPIDO.md
+   ✓ README.md
+   ✓ (y otros que quieras)
+
+5. Arrastra a GitHub o usa "choose your files"
+
+6. Message: "Agregados archivos del simulador"
+
+7. Click "Commit changes"
+
+8. ✓ Archivos subidos
+
+
+OPCIÓN B: CON GIT (MÁS PROFESIONAL)
+
+1. Instala Git: https://git-scm.com/download/win
+   (Descarga e instala, es simple)
+
+2. Abre PowerShell en tu carpeta del proyecto:
+   - Click derecho en la carpeta
+   - "Open PowerShell window here"
+
+3. Ejecuta estos comandos (uno por uno, presiona Enter después de cada):
+
+   git config --global user.name "Tu Nombre"
+   git config --global user.email "tu@email.com"
+   
+   git init
+   git add .
+   git commit -m "v1.0 - Simulador Sísmico"
+   git branch -M main
+   
+4. Copia esta línea, reemplaza TUUSUARIO con tu usuario GitHub:
+   git remote add origin https://github.com/TUUSUARIO/simulador-sismico.git
+
+5. Ejecuta:
+   git push -u origin main
+
+6. Te pedirá usuario y contraseña:
+   - Usuario: Tu usuario GitHub
+   - Contraseña: Tu contraseña GitHub
+   
+7. ✓ Listo, archivos subidos
+
+
+PASO 4: ACTIVAR GITHUB PAGES (30 SEGUNDOS)
+────────────────────────────────────────────────────────────────────────────
+
+1. En tu repositorio GitHub, ve a "Settings"
+
+2. En el menú izquierdo, haz scroll hasta "Pages"
+
+3. En "Source":
+   - Selecciona: "Deploy from a branch"
+
+4. Branch:
+   - Selecciona: "main" / "(root)"
+
+5. Click "Save"
+
+6. Espera 1-2 minutos
+
+7. ✓ ¡Tu sitio está en línea!
+
+
+PASO 5: ENCONTRAR TU URL
+────────────────────────────────────────────────────────────────────────────
+
+1. En "Pages", encontrarás tu URL:
+   https://TUUSUARIO.github.io/simulador-sismico/
+
+2. O directamente al HTML:
+   https://TUUSUARIO.github.io/simulador-sismico/sismo.html
+
+
+PRUEBA TU SIMULADOR:
+────────────────────────────────────────────────────────────────────────────
+
+1. Copia tu URL
+2. Abre en navegador
+3. ¡Disfruta! La animación funciona igual que en tu PC
+
+
+═══════════════════════════════════════════════════════════════════════════
+ OPCIÓN PROFESIONAL: VERCEL (Más rápido)
+═══════════════════════════════════════════════════════════════════════════
+
+Si ya completaste GitHub, ahora puedes desplegar en Vercel para más velocidad.
+
+PASO 1: CREAR CUENTA VERCEL (1 MINUTO)
+────────────────────────────────────────────────────────────────────────────
+
+1. Ve a: https://vercel.com/
+
+2. Click "Sign Up"
+
+3. Click "Continue with GitHub"
+
+4. Autoriza Vercel
+
+5. ✓ Cuenta creada
+
+
+PASO 2: CREAR PROYECTO EN VERCEL (1 MINUTO)
+────────────────────────────────────────────────────────────────────────────
+
+1. Haz click en "New Project" o "Add New"
+
+2. "Import Git Repository"
+
+3. Busca y selecciona "simulador-sismico"
+
+4. Click "Import"
+
+5. Settings (puedes dejar todo por defecto):
+   - Framework Preset: Other
+   - Root Directory: ./
+   - Build Command: (vacío)
+   - Deploy: (vacío)
+
+6. Click "Deploy"
+
+7. Espera 1-2 minutos
+
+8. ✓ Tu sitio en: https://simulador-sismico.vercel.app
+
+
+ACTUALIZAR EN EL FUTURO:
+────────────────────────────────────────────────────────────────────────────
+
+Cada vez que hagas cambios:
+
+1. Abre PowerShell en tu carpeta
+2. Ejecuta:
+   git add .
+   git commit -m "Descripción del cambio"
+   git push
+
+3. GitHub y Vercel se actualizan automáticamente
+
+
+═══════════════════════════════════════════════════════════════════════════
+ OPCIÓN PARA ANÁLISIS: STREAMLIT CLOUD
+═══════════════════════════════════════════════════════════════════════════
+
+Si quieres también el análisis numérico en línea.
+
+PASO 1: TENER APP.PY EN GITHUB
+────────────────────────────────────────────────────────────────────────────
+
+1. Sube también app.py a tu repositorio GitHub
+   (Sigue los mismos pasos del PASO 3 arriba)
+
+
+PASO 2: CREAR CUENTA STREAMLIT CLOUD (1 MINUTO)
+────────────────────────────────────────────────────────────────────────────
+
+1. Ve a: https://streamlit.io/cloud
+
+2. Click "Sign in" → "GitHub"
+
+3. Autoriza
+
+4. ✓ Cuenta creada
+
+
+PASO 3: DESPLEGAR APP (1 MINUTO)
+────────────────────────────────────────────────────────────────────────────
+
+1. Click "Create app"
+
+2. Repository: Tu repositorio (simulador-sismico)
+
+3. Branch: main
+
+4. Main file path: app.py
+
+5. Click "Deploy"
+
+6. ✓ Tu app está en: https://simulador-sismico.streamlit.app
+
+
+═══════════════════════════════════════════════════════════════════════════
+ RESULTADO FINAL
+═══════════════════════════════════════════════════════════════════════════
+
+Tendrás 3 URLs disponibles:
+
+1. Visualizador rápido en GitHub Pages:
+   https://TUUSUARIO.github.io/simulador-sismico/sismo.html
+
+2. Versión mejorada en Vercel:
+   https://simulador-sismico.vercel.app
+
+3. Análisis en Streamlit (si la desplegaste):
+   https://simulador-sismico.streamlit.app
+
+¡Todas funcionan sin tu PC! Puedes compartirlas con quien quieras.
+
+
+═══════════════════════════════════════════════════════════════════════════
+ PREGUNTAS FRECUENTES
+═══════════════════════════════════════════════════════════════════════════
+
+❓ ¿Cuesta dinero?
+   ✓ No, todo es GRATIS. Puedes pagar si quieres dominios personalizados.
+
+❓ ¿Necesito mi PC encendido?
+   ✓ No. Una vez desplegado, funciona 24/7 en los servidores de GitHub/Vercel.
+
+❓ ¿Puedo cambiar el código después?
+   ✓ Sí. Haz cambios locales y haz git push. Se actualiza automáticamente.
+
+❓ ¿Cuánta gente puede acceder?
+   ✓ Ilimitado. El tráfico es gratis.
+
+❓ ¿Es seguro compartir mi repositorio?
+   ✓ Sí, GitHub es seguro. No contiene datos personales peligrosos.
+
+❓ ¿Qué pasa si borro algo?
+   ✓ Git guarda el historial. Puedes recuperar versiones antiguas.
+
+
+═══════════════════════════════════════════════════════════════════════════
+ SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════
+
+❌ "No veo mi sitio después de esperar"
+   ✓ Presiona F5 (refresh) en el navegador
+   ✓ Espera 5 minutos más (a veces tarda)
+   ✓ Verifica que la URL sea correcta
+
+❌ "Git no está instalado"
+   ✓ Descarga: https://git-scm.com/download/win
+   ✓ Instala siguiendo el wizard
+
+❌ "Error: authentication failed"
+   ✓ Usa Token Personal en lugar de contraseña
+   ✓ GitHub → Settings → Developer settings → Tokens → Generate
+
+❌ "Los archivos no se suben"
+   ✓ Verifica que seleccionaste los archivos correctos
+   ✓ Usa la interfaz web de GitHub para subir
+
+❌ "Mi sitio dice 404 Not Found"
+   ✓ Verifica que tienen index.html o sismo.html
+   ✓ En la raíz del repositorio
+
+
+═══════════════════════════════════════════════════════════════════════════
+ SIGUIENTES PASOS
+═══════════════════════════════════════════════════════════════════════════
+
+1. ✅ Lee esta guía (ya lo hiciste)
+2. ⬜ Crea una cuenta GitHub (5 minutos)
+3. ⬜ Crea un repositorio (2 minutos)
+4. ⬜ Sube tus archivos (2 minutos)
+5. ⬜ Activa GitHub Pages (30 segundos)
+6. ⬜ ¡Comparte tu URL! 🎉
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+                    ¡En 10 minutos estará en línea!
+
+            No es más difícil que registrarse en Instagram.
+                   ¡Tú puedes! 💪
+
+═══════════════════════════════════════════════════════════════════════════

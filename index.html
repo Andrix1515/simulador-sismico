@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Sísmico - Centro de Control</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            color: #f1f5f9;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #3b82f6, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-top: 10px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #94a3b8;
+            margin-top: 8px;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 35px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #3b82f6, #10b981);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: #475569;
+            background: rgba(30, 41, 59, 0.95);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.2);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #f1f5f9;
+        }
+
+        .card-description {
+            font-size: 14px;
+            color: #cbd5e1;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .features li {
+            font-size: 13px;
+            color: #94a3b8;
+            padding: 6px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+            transform: scale(1.02);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #10b981, #059669);
+        }
+
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #059669, #047857);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+        }
+
+        .footer a {
+            color: #3b82f6;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: #60a5fa;
+        }
+
+        .system-info {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            font-size: 12px;
+        }
+
+        .system-info h3 {
+            color: #3b82f6;
+            margin-bottom: 10px;
+        }
+
+        .system-info p {
+            color: #cbd5e1;
+            margin: 5px 0;
+            padding-left: 15px;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card {
+            animation: fadeInUp 0.8s ease;
+            animation-fill-mode: both;
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 12px;
+        }
+
+        .comparison-table th {
+            background: #1e293b;
+            padding: 10px;
+            text-align: left;
+            color: #3b82f6;
+            border-bottom: 2px solid #334155;
+        }
+
+        .comparison-table td {
+            padding: 10px;
+            border-bottom: 1px solid #334155;
+            color: #cbd5e1;
+        }
+
+        .comparison-table tr:hover {
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .options {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏢 Simulador de Respuesta Sísmica</h1>
+            <p>Sistema SDOF - Un Grado de Libertad</p>
+            <div class="subtitle">Elige tu interfaz preferida para comenzar</div>
+        </div>
+
+        <div class="system-info">
+            <h3>ℹ️ Información del Sistema</h3>
+            <p>✓ Traducción completa al español</p>
+            <p>✓ Animaciones realistas con múltiples edificios</p>
+            <p>✓ Interfaz profesional y moderna</p>
+            <p>✓ Análisis dinámico completo de estructuras</p>
+        </div>
+
+        <div class="options">
+            <div class="card">
+                <span class="card-icon">📊</span>
+                <div class="card-title">Streamlit - Análisis Completo</div>
+                <p class="card-description">Aplicación científica con análisis numérico detallado</p>
+                <ul class="features">
+                    <li>Múltiples gráficas y análisis</li>
+                    <li>Cálculo de energía cinética y potencial</li>
+                    <li>Método RK45 de alta precisión</li>
+                    <li>Estadísticas detalladas</li>
+                    <li>Interfaz interactiva profesional</li>
+                </ul>
+                <button class="btn" onclick="abrirStreamlit()">
+                    Abrir Streamlit →
+                </button>
+            </div>
+
+            <div class="card">
+                <span class="card-icon">🎬</span>
+                <div class="card-title">Visualizador Web - Animación</div>
+                <p class="card-description">Simulador interactivo con animación visual en tiempo real</p>
+                <ul class="features">
+                    <li>Animación suave de edificios</li>
+                    <li>Controles en tiempo real</li>
+                    <li>Sin instalación requerida</li>
+                    <li>Funciona en cualquier navegador</li>
+                    <li>Detalles visuales realistas</li>
+                </ul>
+                <button class="btn btn-secondary" onclick="abrirVisualizer()">
+                    Abrir Visualizador →
+                </button>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; background: rgba(15, 23, 42, 0.8); border: 1px solid #334155; border-radius: 8px; padding: 25px;">
+            <h3 style="color: #3b82f6; margin-bottom: 15px;">📋 Comparativa de Opciones</h3>
+            <table class="comparison-table">
+                <tr>
+                    <th>Característica</th>
+                    <th>Streamlit</th>
+                    <th>Visualizador Web</th>
+                </tr>
+                <tr>
+                    <td><strong>Animación Visual</strong></td>
+                    <td>✓ Gráficas estáticas</td>
+                    <td>✓ Animación en tiempo real</td>
+                </tr>
+                <tr>
+                    <td><strong>Análisis Numérico</strong></td>
+                    <td>✓ Completo con RK45</td>
+                    <td>Simulación simplificada</td>
+                </tr>
+                <tr>
+                    <td><strong>Múltiples Gráficas</strong></td>
+                    <td>✓ 6+ gráficas</td>
+                    <td>Visualización principal</td>
+                </tr>
+                <tr>
+                    <td><strong>Instalación</strong></td>
+                    <td>Requiere Python + librerías</td>
+                    <td>✓ Solo abrir en navegador</td>
+                </tr>
+                <tr>
+                    <td><strong>Interfaz Responsiva</strong></td>
+                    <td>Buena en desktop</td>
+                    <td>✓ Responsiva en móvil</td>
+                </tr>
+                <tr>
+                    <td><strong>Estadísticas en Tiempo Real</strong></td>
+                    <td>✓ Cálculos continuos</td>
+                    <td>✓ Métricas dinámicas</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="footer">
+            <p><strong>Recomendación:</strong> Usa <strong>Streamlit</strong> para análisis profundo y <strong>Visualizador Web</strong> para demostración rápida e intuitiva.</p>
+            <p style="margin-top: 10px;">Versión 1.0 | Diciembre 2025 | <a href="README.md">Ver documentación completa</a></p>
+        </div>
+    </div>
+
+    <script>
+        function abrirStreamlit() {
+            alert('Para abrir Streamlit, ejecuta en la terminal:\n\nstreamlit run app.py\n\nAsegúrate de estar en la carpeta correcta.');
+        }
+
+        function abrirVisualizer() {
+            window.open('sismo.html', '_blank');
+        }
+    </script>
+</body>
+</html>
