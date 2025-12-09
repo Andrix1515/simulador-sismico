@@ -7,6 +7,9 @@
 import streamlit as st
 import numpy as np
 from scipy.integrate import solve_ivp
+import matplotlib
+# For headless environments (Streamlit Cloud / servidores), usar backend 'Agg'
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 import matplotlib.patches as mpatches
@@ -122,11 +125,17 @@ def modelo_sdof(ti, y):
     Fi = np.interp(ti, t, F_t)
     a = (Fi - c * v - k * x) / m
     return [v, a]
-
-y0 = [0, 0]
-sol = solve_ivp(modelo_sdof, [0, T], y0, t_eval=t, method='RK45', dense_output=True)
-x = sol.y[0]
-v = sol.y[1]
+try:
+    y0 = [0, 0]
+    # Evitar dense_output en entornos con restricciones; RK45 sin dense_output es suficiente
+    sol = solve_ivp(modelo_sdof, [0, T], y0, t_eval=t, method='RK45')
+    x = sol.y[0]
+    v = sol.y[1]
+except Exception as e:
+    st.error(f"Error al resolver la ecuación diferencial: {e}")
+    # Valores de respaldo para evitar que la app falle completamente
+    x = np.zeros_like(t)
+    v = np.zeros_like(t)
 
 # Calcular aceleración de la estructura
 a_struct = np.gradient(v, dt)
